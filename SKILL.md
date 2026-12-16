@@ -65,6 +65,10 @@ description: 将用户文案、用户选题或推荐选题制作成完整心理�
 
 读取 [references/copywriting-and-storyboard.md](references/copywriting-and-storyboard.md)，先输出完整口播，再输出逐段分镜表。文案长度按目标时长和实际语速确定，45–60 秒可从约 160–240 个汉字起草，采用“钩子—共鸣—解释/反转—行动—收尾”结构；不能为了套模板牺牲观点的自然性。
 
+## 画风表述
+
+宣传和介绍可使用“Irasutoya（いらすとや）风格启发的日系插画感与粉笔手绘动画”，突出圆脸、短肢、纯黑豆眼、柔和水彩色块和表情包式情境表达。Irasutoya 作者为みふねたかし（Takashi Mifune）。演示图像为 AI 生成插画与本地排版。官方素材的使用按 https://www.irasutoya.com/p/terms.html 处理，作者保留著作权。
+
 ## 默认插画复杂程度
 
 默认采用用户已认可的**中高复杂度隐喻插画**。生成前读取 [references/metaphor-and-complexity.md](references/metaphor-and-complexity.md)，查看 [assets/complexity-reference.png](assets/complexity-reference.png)。这张认可样图提供道具关联、情境完整度和细节层次的基准，人物比例、眼睛和色块风格继续依据 `assets/style-reference.png`。

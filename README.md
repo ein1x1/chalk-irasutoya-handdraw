@@ -1,10 +1,16 @@
 # chalk-irasutoya-handdraw
 
-把一个心理学选题，做成带隐喻插画、口播、字幕和同步书写音效的粉笔手绘短视频。
+把表情包里熟悉的 Irasutoya 日系插画感，做成有隐喻、有口播、有同步粉笔声的科普短视频。
 
-An agent skill for turning psychology topics into chalkboard explainer videos with visual metaphors, voiceover, synchronized writing sounds and matching covers.
+An Irasutoya-inspired agent skill for chalkboard psychology videos, with AI-generated visual metaphors, voiceover, synchronized writing sounds and matching covers.
 
 ![横版封面示例](docs/cover-landscape.jpg)
+
+## 画风来源与特点
+
+这个 skill 参考 Irasutoya（いらすとや）那种常见于网络梗图与表情包的日系插画感，结合深绿黑板、暖白粉笔线和隐喻叙事。Irasutoya 的作者是日本插画师みふねたかし（Takashi Mifune）。本项目的演示插画通过 AI 生成并在本地排版，项目由维护者独立开发。[Irasutoya](https://www.irasutoya.com/) · [网络梗图中的使用](https://knowyourmeme.com/memes/sites/irasutoya)
+
+Irasutoya 官方素材按照其使用条款免费提供，作者保留著作权。直接使用官方素材时按其具体条件处理，代码的 MIT 许可适用于本仓库的代码和文档。[官方使用条款](https://www.irasutoya.com/p/terms.html)
 
 ## 看效果
 
