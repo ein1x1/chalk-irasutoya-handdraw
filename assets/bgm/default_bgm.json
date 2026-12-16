@@ -1,0 +1,9 @@
+{
+  "file": "default_bgm.mp3",
+  "bundled": false,
+  "source": "Supply your own licensed BGM file or provide a project-specific audio path",
+  "start_offset_seconds": 0,
+  "fade_in_seconds": 0.4,
+  "fade_out_seconds": 3,
+  "mixing": "Set the offset and gain for your chosen track; duck music under narration"
+}

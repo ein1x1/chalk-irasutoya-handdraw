@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+work/
+outputs/
+assets/bgm/default_bgm.mp3

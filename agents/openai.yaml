@@ -1,0 +1,7 @@
+interface:
+  display_name: "深绿粉笔手绘动画"
+  short_description: "隐喻叙事插画、配音配乐与同步粉笔音效的完整心理科普短视频"
+  brand_color: "#24372C"
+  default_prompt: "使用 $chalk-irasutoya-handdraw，根据我的选题或推荐选题写心理科普脚本，先询问横版还是竖版，以及使用 AI 配音还是我的录音，AI 配音先提供两个样音让我选择，再制作中高复杂度隐喻分镜与深绿粉笔手绘视频，配好音乐与逐帧同步书写音效并合成完整短片。"
+policy:
+  allow_implicit_invocation: true

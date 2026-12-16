@@ -1,0 +1,21 @@
+{
+  "sample_text": "越想赶紧睡着，怎么反而越清醒？每看一次时间，就更着急一点。今晚，先放下必须睡着的任务，允许自己，安静地休息。",
+  "voices": [
+    {
+      "option": "A",
+      "display_name": "云希男声",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-5%",
+      "pitch": "-1Hz",
+      "sample": "A-warm-narration.mp3"
+    },
+    {
+      "option": "B",
+      "display_name": "云健男声",
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "-8%",
+      "pitch": "-2Hz",
+      "sample": "B-expressive-narration.mp3"
+    }
+  ]
+}
